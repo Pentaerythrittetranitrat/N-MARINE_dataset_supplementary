@@ -1,6 +1,8 @@
 # NMARINE_dataset_supplementary
 
-
+TODO:
+- Links to Data (platform tbd)
+- Links to models on HuggingFace
 
 ## Getting started
 
