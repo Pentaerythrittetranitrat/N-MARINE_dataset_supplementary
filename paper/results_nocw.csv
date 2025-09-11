@@ -1,0 +1,81 @@
+Species,mAP50,Experiment
+All Species,0.806,No Classweights
+All Species,0.818,No Classweights
+All Species,0.812,No Classweights
+All Species,0.798,No Classweights
+All Species,0.806,No Classweights
+Atlantic Cod,0.903,No Classweights
+Atlantic Cod,0.903,No Classweights
+Atlantic Cod,0.911,No Classweights
+Atlantic Cod,0.905,No Classweights
+Atlantic Cod,0.901,No Classweights
+Roughhead Grenadier,0.926,No Classweights
+Roughhead Grenadier,0.911,No Classweights
+Roughhead Grenadier,0.931,No Classweights
+Roughhead Grenadier,0.914,No Classweights
+Roughhead Grenadier,0.9,No Classweights
+Atlantic Halibut,0.174,No Classweights
+Atlantic Halibut,0.213,No Classweights
+Atlantic Halibut,0.141,No Classweights
+Atlantic Halibut,0.02,No Classweights
+Atlantic Halibut,0.0666,No Classweights
+Redfish Mentella,0.96,No Classweights
+Redfish Mentella,0.976,No Classweights
+Redfish Mentella,0.968,No Classweights
+Redfish Mentella,0.963,No Classweights
+Redfish Mentella,0.959,No Classweights
+Thorny Skate,0.878,No Classweights
+Thorny Skate,0.825,No Classweights
+Thorny Skate,0.854,No Classweights
+Thorny Skate,0.855,No Classweights
+Thorny Skate,0.889,No Classweights
+Striped Wolffish,0.93,No Classweights
+Striped Wolffish,0.965,No Classweights
+Striped Wolffish,0.973,No Classweights
+Striped Wolffish,0.98,No Classweights
+Striped Wolffish,0.961,No Classweights
+Spinytail Skate,0.871,No Classweights
+Spinytail Skate,0.932,No Classweights
+Spinytail Skate,0.904,No Classweights
+Spinytail Skate,0.949,No Classweights
+Spinytail Skate,0.962,No Classweights
+All Species,0.804,Classweights
+All Species,0.739,Classweights
+All Species,0.801,Classweights
+All Species,0.799,Classweights
+All Species,0.776,Classweights
+Atlantic Cod,0.884,Classweights
+Atlantic Cod,0.859,Classweights
+Atlantic Cod,0.893,Classweights
+Atlantic Cod,0.897,Classweights
+Atlantic Cod,0.868,Classweights
+Roughhead Grenadier,0.908,Classweights
+Roughhead Grenadier,0.876,Classweights
+Roughhead Grenadier,0.924,Classweights
+Roughhead Grenadier,0.923,Classweights
+Roughhead Grenadier,0.884,Classweights
+Atlantic Halibut,0.106,Classweights
+Atlantic Halibut,0.115,Classweights
+Atlantic Halibut,0.188,Classweights
+Atlantic Halibut,0.155,Classweights
+Atlantic Halibut,0.0274,Classweights
+Redfish Mentella,0.921,Classweights
+Redfish Mentella,0.903,Classweights
+Redfish Mentella,0.966,Classweights
+Redfish Mentella,0.938,Classweights
+Redfish Mentella,0.909,Classweights
+Thorny Skate,0.873,Classweights
+Thorny Skate,0.798,Classweights
+Thorny Skate,0.861,Classweights
+Thorny Skate,0.89,Classweights
+Thorny Skate,0.816,Classweights
+Striped Wolffish,0.967,Classweights
+Striped Wolffish,0.96,Classweights
+Striped Wolffish,0.968,Classweights
+Striped Wolffish,0.982,Classweights
+Striped Wolffish,0.965,Classweights
+Spinytail Skate,0.969,Classweights
+Spinytail Skate,0.666,Classweights
+Spinytail Skate,0.805,Classweights
+Spinytail Skate,0.81,Classweights
+Spinytail Skate,0.964,Classweights
